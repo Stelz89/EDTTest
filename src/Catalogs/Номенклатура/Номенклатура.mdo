@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="197cdd7d-3359-482d-ac37-9646e556f477">
+  <producedTypes>
+    <objectType typeId="5dca7826-b14a-402a-a207-e3e792bddbdc" valueTypeId="9403d02c-62e0-4a92-a36e-582f69fe35ab"/>
+    <refType typeId="534ffaee-4c15-4a27-93ae-0506bd0d05a6" valueTypeId="c4fd6efe-7ed4-454b-82a6-da07a8131d29"/>
+    <selectionType typeId="f32f5102-75e8-4437-8f38-a6cb5899a9df" valueTypeId="c9f59aa0-6907-4bbc-93f4-bc98a7410c55"/>
+    <listType typeId="c2b17643-3c32-442b-8c70-745aa568d6ac" valueTypeId="3c55cf78-7c4b-448e-a957-0ea07f1c7739"/>
+    <managerType typeId="44d13277-7368-434e-8801-73d7ca552e1f" valueTypeId="d4fe2a9e-8044-4565-ac2d-86d25fc123f2"/>
+  </producedTypes>
+  <name>Номенклатура</name>
+  <synonym>
+    <key>ru</key>
+    <value>Номенклатура</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Номенклатура.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Номенклатура.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="f57a3f58-5018-4956-9dfe-6f568dd3511d">
+    <name>Артикул</name>
+    <synonym>
+      <key>ru</key>
+      <value>Артикул</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>
