@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a3a9949e-f1f0-4b3a-821f-a85a9fb2fb3c">
-  <name>ДемонстрационноеПриложение</name>
+  <name>ДемоПриложение</name>
   <synonym>
     <key>ru</key>
-    <value>Демонстрационное приложение</value>
+    <value>Демо приложение</value>
   </synonym>
   <comment> </comment>
   <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="71dad3e5-411e-4faa-9358-8eccdce47784"/>
